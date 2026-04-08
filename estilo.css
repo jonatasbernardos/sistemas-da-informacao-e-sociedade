@@ -1,0 +1,128 @@
+/* versao final - simples, cores alinhadas ao logo (azul escuro, laranja, verde-agua) */
+
+body {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  background-color: #f0ebe3;
+  color: #2a2a2a;
+  margin: 0;
+  padding: 20px 18px 32px;
+  max-width: 820px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.55;
+  font-size: 16px;
+}
+
+.topo {
+  background-color: #143a66;
+  color: #ffffff;
+  padding: 18px 16px 20px;
+  text-align: center;
+  border: 2px solid #0d2847;
+}
+
+.topo .logo {
+  display: block;
+  margin: 0 auto 12px;
+  max-width: 150px;
+  width: 100%;
+  height: auto;
+  filter: brightness(0) invert(1);
+}
+
+.topo h1 {
+  margin: 0;
+  font-size: 26px;
+  letter-spacing: 0.5px;
+}
+
+.subtitulo {
+  margin: 10px 0 0 0;
+  font-size: 15px;
+  opacity: 0.95;
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.valores {
+  text-align: center;
+  font-size: 13px;
+  color: #fff;
+  margin: 14px 0 0;
+  font-family: Arial, Helvetica, sans-serif;
+  letter-spacing: 1px;
+}
+
+.caixa {
+  border: 1px solid #888888;
+  padding: 14px 16px;
+  margin-top: 14px;
+  background-color: #ffffff;
+  box-shadow: 1px 2px 0 rgba(0, 0, 0, 0.06);
+}
+
+.destaque-amarelo {
+  background-color: #fff9e0;
+  border-color: #c9a227;
+  border-left: 4px solid #e67e22;
+}
+
+.destaque-verde {
+  background-color: #e8f7f0;
+  border-color: #2d8f6f;
+  border-left: 4px solid #1a9d8a;
+}
+
+.destaque-laranja {
+  background-color: #fff3e6;
+  border-color: #d97706;
+  border-left: 4px solid #ea580c;
+}
+
+h2 {
+  font-size: 18px;
+  margin-top: 0;
+  margin-bottom: 8px;
+  color: #143a66;
+}
+
+.caixa-contato {
+  background-color: #f8fafc;
+  border: 2px dashed #143a66;
+}
+
+.caixa-contato p {
+  margin: 0 0 10px;
+}
+
+.caixa-contato p:last-child {
+  margin-bottom: 0;
+}
+
+.contato-linha {
+  margin: 6px 0;
+}
+
+a {
+  color: #0b4f8c;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.voltar {
+  margin-top: 22px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.rodape {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 28px;
+  color: #555555;
+  padding-top: 12px;
+  border-top: 1px solid #cccccc;
+}
